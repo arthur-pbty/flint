@@ -22,7 +22,7 @@ jobs:
           echo "    Starting deployment"
           echo "============================"
 
-          APP_DIR="/srv/apps/Flint"
+          APP_DIR="/opt/apps/flint"
 
           cd "$APP_DIR"
 
